@@ -1,5 +1,7 @@
 # Intelligent Software Engineering Infrastructure — Demo
 
+[Kalite modeli — nitelikler, ölçülebilir kısıtlar ve doğrulama](docs/quality/QUALITY_MODEL.md)
+
 [Canlı demoyu açın](https://cigdemavci.github.io/ise-infrastructure-demo/).
 
 Bu etkileşimli sayfa üç mimari kavramı örnek senaryolarla gösterir:
