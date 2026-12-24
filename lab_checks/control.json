@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "mode": "browser",
+  "required_evidence": [
+    "PROCESS_TAILORING.md",
+    "README.md",
+    "index.html"
+  ],
+  "phase_gate": "Verify visual scenarios and smoke; no actual benchmark or production claims.",
+  "existing_executables": [],
+  "suites": {}
+}
