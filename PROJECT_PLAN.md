@@ -66,3 +66,7 @@ Kapasite, bütçe, kesin bitiş ve yeni personel ataması: mevcut onaylı kaynak
 - Sonraki review: WP-01 / Demo baseline; proje sahibi başlangıç ve kapasiteyi teyit eder.
 
 **Onay:** bekliyor. Belge değişiklikleri PR ile; milestone/issue tarihleri ve atamaları canlı sistemde yetkili kişi tarafından güncellenir.
+
+## Organizasyon ve rol dağılımı
+
+[ORGANIZATION.md](ORGANIZATION.md) — proje organizasyon şeması, mevcut atamalar, ortak fonksiyonlar, RACI ve bağımsız onay sınırları. Görev ve rol onayı canlı kayıtlarda ayrı yürütülür.
